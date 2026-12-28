@@ -15,7 +15,7 @@ jobs:
           unzip -o OverrideMvWeb_v1.0.zip
           rm -f OverrideMvWeb_v1.0.zip
           rm -rf __MACOSX
-          find . -path ./.git -prune -o -name .DS_Store -print -delete
+          find . -name .DS_Store -not -path "./.git/*" -delete
           rm -f .github/workflows/unzip.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
